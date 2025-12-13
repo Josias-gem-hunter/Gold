@@ -1,0 +1,59 @@
+body {
+  font-family: Arial;
+  background: #f0f2f5;
+  margin: 0;
+}
+
+.navbar {
+  background: #1877f2;
+  color: white;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.container {
+  width: 500px;
+  margin: auto;
+}
+
+.profile, .post-box, .post {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.profile img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+textarea {
+  width: 100%;
+  height: 60px;
+}
+
+button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: white;
+  width: 300px;
+  margin: 120px auto;
+  padding: 20px;
+}
