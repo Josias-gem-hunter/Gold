@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Facebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">MiniFacebook</div>
+
+<div class="container">
+  <div class="profile">
+    <img id="profilePic">
+    <h2 id="username"></h2>
+    <p id="bio"></p>
+    <button onclick="openSettings()">Edit Profile</button>
+  </div>
+
+  <div class="post-box">
+    <textarea id="postText" placeholder="What's on your mind?"></textarea>
+    <button onclick="addPost()">Post</button>
+  </div>
+
+  <div id="posts"></div>
+</div>
+
+<!-- SETTINGS -->
+<div id="settings" class="modal">
+  <div class="modal-content">
+    <h3>Edit Profile</h3>
+    <input id="nameInput" placeholder="Name">
+    <input id="bioInput" placeholder="Bio">
+    <input id="picInput" placeholder="Profile Picture URL">
+    <button onclick="saveSettings()">Save</button>
+    <button onclick="closeSettings()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
